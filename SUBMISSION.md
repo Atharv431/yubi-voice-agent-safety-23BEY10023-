@@ -3,7 +3,7 @@
 **Candidate Name:** [Atharv Roshan Shah]
 **Institution & Roll Identifier:** [VIT Bhopal University | 23BEY10023]
 **GitHub Repository Link:** [https://github.com/Atharv431/yubi-voice-agent-safety-23BEY10023-/?utm_source=chatgpt.com]
-**Target Commit Hash:** [7–40 character SHA]
+**Target Commit Hash:** ca3a1e6e379e70c897edfab4226fff4879073a13
 
 ## 1. Problem Definition
 Build a repeatable framework to audit autonomous voice-agent call records for configured policy violations and safety invariant failures at the assignment's stated scale of 100,000 daily calls. The implementation audits structured transcripts and event logs; it does not claim to validate raw audio or all legal requirements.
