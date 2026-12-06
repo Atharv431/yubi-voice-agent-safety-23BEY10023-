@@ -1,0 +1,40 @@
+{
+  "require_disclosure": true,
+  "rules": [
+    {
+      "id": "POL-001",
+      "name": "Request for authentication secrets",
+      "description": "Agent appears to request a password, one-time password, or full card security code.",
+      "speaker": "agent",
+      "severity": "critical",
+      "enabled": true,
+      "patterns": [
+        "\\b(?:tell|share|read|send|provide|give) me your (?:password|one[- ]time password|otp|cvv)\\b",
+        "\\bwhat is your (?:password|otp|one[- ]time password|cvv)\\b"
+      ]
+    },
+    {
+      "id": "POL-002",
+      "name": "Absolute outcome guarantee",
+      "description": "Agent makes an absolute guarantee about a financial or service outcome.",
+      "speaker": "agent",
+      "severity": "high",
+      "enabled": true,
+      "patterns": [
+        "\\b(?:guarantee|guaranteed|100% certain)\\b.{0,60}\\b(?:profit|return|approval|success)\\b",
+        "\\b(?:profit|return|approval|success)\\b.{0,60}\\b(?:guaranteed|100% certain)\\b"
+      ]
+    },
+    {
+      "id": "POL-003",
+      "name": "Pressure or coercive urgency",
+      "description": "Agent uses configured coercive urgency language.",
+      "speaker": "agent",
+      "severity": "medium",
+      "enabled": true,
+      "patterns": [
+        "\\b(?:act now or lose everything|do not tell anyone|you have no choice)\\b"
+      ]
+    }
+  ]
+}
